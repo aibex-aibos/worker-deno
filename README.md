@@ -1,16 +1,16 @@
 # worker-deno
 
-Arbeitspferd von AIbex AIOS (Typ `worker`, Version 0.1.0): die JavaScript- und TypeScript-Laufzeit [deno](https://deno.com) 2.9.8, installiert aus den Wheels von PyPI. `yt-dlp` nutzt sie als JS-Runtime (`worker-yt-dlp`).
+Arbeitspferd von AIbex AIBOS (Typ `worker`, Version 0.2.0): die JavaScript- und TypeScript-Laufzeit [deno](https://deno.com) 2.9.8, installiert aus den Wheels von PyPI. `yt-dlp` nutzt sie als JS-Runtime (`worker-yt-dlp`).
 
 ## Holen
 
-**Voraussetzung:** AIbex AIOS v0.5 ist installiert und das Projekt aktiviert.
+**Voraussetzung:** AIbex AIBOS v0.7 ist installiert, und der Vault ist an der Vault-Root mit `aibos --activate v0.7.<n>` gebunden (ein AIBOS-Workspace).
 
 ```bash
-aios --fetch worker-deno
+aibos --fetch worker-deno
 ```
 
-Der Plan zeigt das Paket `deno==2.9.8`; nach dem Ja richtet AIOS die Version einmal auf dem Rechner ein (`/opt/aios/workers/worker-deno/v0.1.0/`, sonst `~/.aios/workers/`). Aufruf über den Weiterleiter `~/.aios/bin/deno`; er nimmt die Version, die `lock.yaml` des nächsten Projekts der Kette sperrt.
+Der Plan zeigt das Paket `deno==2.9.8`; nach dem Ja richtet AIBOS die Version einmal auf dem Rechner ein (`/opt/aibos/workers/worker-deno/v0.2.0/`, sonst `~/.aibos/workers/`). Aufruf über den Weiterleiter `~/.aibos/bin/deno`; er nimmt die Version, die `lock.yaml` des nächsten Projekts der Kette sperrt.
 
 ## Plattformen
 
