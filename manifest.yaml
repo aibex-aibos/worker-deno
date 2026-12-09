@@ -1,5 +1,5 @@
 name: worker-deno
-version: 0.2.1-rc1
+version: 0.2.1
 type: worker
 description: "Arbeitspferd deno: JavaScript- und TypeScript-Laufzeit, aus den Wheels von PyPI (macOS arm64 und x86_64, Linux x86_64 und aarch64 mit glibc ab 2.27)"
 license: Apache-2.0
